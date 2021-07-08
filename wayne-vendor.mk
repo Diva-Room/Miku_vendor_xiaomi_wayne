@@ -1256,7 +1256,6 @@ PRODUCT_PACKAGES += \
     cnss-daemon \
     diag-router \
     dspservice \
-    hvdcp_opti \
     android.hardware.gatekeeper@1.0-service-qti \
     android.hardware.gnss-aidl-service-qti \
     android.hardware.keymaster@3.0-service-qti \
