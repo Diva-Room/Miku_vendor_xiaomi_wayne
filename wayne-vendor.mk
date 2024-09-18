@@ -1033,7 +1033,6 @@ PRODUCT_PACKAGES += \
     libsystem_health_mon \
     libtime_genoff \
     libvendor.goodix.hardware.fingerprint@1.0-service \
-    libvendor.goodix.hardware.fingerprint@1.0 \
     libwms \
     libwqe \
     libxml \

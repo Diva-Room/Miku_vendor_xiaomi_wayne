@@ -22409,7 +22409,7 @@ cc_prebuilt_library_shared {
                 "libcrypto",
                 "libgf_hal",
                 "libgf_ca",
-                "libvendor.goodix.hardware.fingerprint@1.0",
+                "vendor.goodix.hardware.fingerprint@1.0",
                 "libvendor.goodix.hardware.fingerprint@1.0-service",
                 "libm",
                 "liblog",
@@ -25199,38 +25199,10 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "android.hidl.base@1.0",
                 "android.hardware.keymaster@3.0",
-                "libvendor.goodix.hardware.fingerprint@1.0",
+                "vendor.goodix.hardware.fingerprint@1.0",
                 "libgf_hal",
                 "libgf_ca",
                 "libQSEEComAPI",
-                "libm",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libvendor.goodix.hardware.fingerprint@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libvendor.goodix.hardware.fingerprint@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase-v32",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libdl",
-                "libc",
                 "libm",
             ],
         },
