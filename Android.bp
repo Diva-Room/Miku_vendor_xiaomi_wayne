@@ -677,7 +677,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libQSEEComAPI.so",
             ],
             shared_libs: [
-                "libion",
+                "libion_dmaheap",
                 "libcutils",
                 "libutils",
                 "liblog",
@@ -692,7 +692,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libQSEEComAPI.so",
             ],
             shared_libs: [
-                "libion",
+                "libion_dmaheap",
                 "libcutils",
                 "libutils",
                 "liblog",
