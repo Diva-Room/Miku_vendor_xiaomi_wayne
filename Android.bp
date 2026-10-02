@@ -22974,6 +22974,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libgf_ca.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "libQSEEComAPI",
                 "libhardware",
                 "libc",
