@@ -157,7 +157,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/wayne/proprietary/vendor/radio/qcril_database/upgrade/7_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/upgrade/7_version_update_ecc_table.sql
 
 PRODUCT_PACKAGES += \
-    vendor.qti.hardware.perf2-V1-ndk \
     libFileMux \
     libOmxMux \
     eglSubDriverAndroid \
@@ -1143,9 +1142,6 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libscveObjectSegmentation_skel_so \
     vendor_lib_rfsa_adsp_libscveT2T_skel_so \
     libmmosal \
-    libqti-perfd-client_system \
-    libqti_performance \
-    vendor.qti.hardware.iop@2.0 \
     vendor.qti.hardware.mwqemadapter@1.0 \
     libmmparser_lite \
     com.qualcomm.qti.dpm.api@1.0 \
