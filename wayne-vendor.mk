@@ -232,7 +232,6 @@ PRODUCT_PACKAGES += \
     libOmxQcelp13Dec \
     libOmxVideoDSMode \
     libOmxWmaDec \
-    lib_algo_svhdr \
     libacdb-fts \
     libacdbloader \
     libacdbrtac \
@@ -788,8 +787,6 @@ PRODUCT_PACKAGES += \
     libjpegdmahw \
     libjpegehw \
     liblistensoundmodel2 \
-    libmfpostdummy_daemon \
-    libmfproc_dummy_daemon \
     libmm-color-convertor \
     libmmcamera2_c2d_module \
     libmmcamera2_cpp_module \
@@ -808,7 +805,6 @@ PRODUCT_PACKAGES += \
     libmmcamera2_stats_lib \
     libmmcamera2_stats_modules \
     libmmcamera_bokeh \
-    libmmcamera_bp_svhdr \
     libmmcamera_dbg \
     libmmcamera_depth_map \
     libmmcamera_eebinparse \
@@ -819,7 +815,6 @@ PRODUCT_PACKAGES += \
     libmmcamera_hdr_gb_lib \
     libmmcamera_imglib \
     libmmcamera_imglib_faceproc_adspstub \
-    libmmcamera_imglib_faceproc_adspstub2 \
     libmmcamera_isp_abf48 \
     libmmcamera_isp_aec_bg_stats47 \
     libmmcamera_isp_bf_stats47 \
@@ -864,15 +859,12 @@ PRODUCT_PACKAGES += \
     libmmcamera_isp_sce40 \
     libmmcamera_isp_snr47 \
     libmmcamera_isp_sub_module \
-    libmmcamera_mfproc_postcpp \
-    libmmcamera_mfproc_precpp \
     libmmcamera_paaf_lib \
     libmmcamera_pdaf \
     libmmcamera_pdafcamif \
     libmmcamera_ppbase_module \
     libmmcamera_ppeiscore \
     libmmcamera_quadracfa \
-    libmmcamera_stillmore_lib \
     libmmcamera_sw2d_lib \
     libmmcamera_thread_services \
     libmmcamera_tintless_algo \
@@ -900,7 +892,6 @@ PRODUCT_PACKAGES += \
     libqomx_jpegenc_pipe \
     libqtigef \
     libremosaic_daemon \
-    libseemore \
     libsmwrapper \
     libasphere \
     libqcbassboost \
