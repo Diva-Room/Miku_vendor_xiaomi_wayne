@@ -3573,7 +3573,7 @@ cc_prebuilt_library_shared {
                 "libz",
                 "libpiex",
                 "libexpat",
-                "libdng_sdk",
+                "libdng_sdk_shim",
                 "libEGL",
                 "libGLESv2",
                 "libnativewindow",
