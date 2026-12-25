@@ -950,7 +950,6 @@ PRODUCT_PACKAGES += \
     libqtigef \
     libremosaic_daemon \
     libsmwrapper \
-    fingerprint.sdm660 \
     libvidhance \
     libvidhance_gyro \
     libasphere \
