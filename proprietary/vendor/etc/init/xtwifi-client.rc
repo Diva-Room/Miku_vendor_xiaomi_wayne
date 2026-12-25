@@ -1,0 +1,18 @@
+# Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+# All rights reserved.
+# Confidential and Proprietary - Qualcomm Technologies, Inc.
+
+on property:vendor.qti.izat.xtwifi-client=enabled
+    start xtwifi-client
+
+on property:vendor.qti.izat.xtwifi-client=disabled
+    stop xtwifi-client
+
+service xtwifi-client /vendor/bin/xtwifi-client --launch-trigger-mask 0x53
+    disabled
+    class late_start
+    user gps
+    group wifi inet gps system oem_2904 logd
+
+on post-fs-data
+    mkdir /data/vendor/location/xtwifi 0770 gps gps

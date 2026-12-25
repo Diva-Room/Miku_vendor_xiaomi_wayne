@@ -370,29 +370,17 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/hw/android.hardware.gatekeeper@1.0-impl-qti.so",
             ],
             shared_libs: [
-
                 "android.hardware.gatekeeper@1.0",
-
                 "libhidlbase",
-
                 "libutils",
-
                 "liblog",
-
                 "libcutils",
-
                 "libkeymasterdeviceutils",
-
                 "libqcbor",
-
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
         android_arm64: {
@@ -400,29 +388,17 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl-qti.so",
             ],
             shared_libs: [
-
                 "android.hardware.gatekeeper@1.0",
-
                 "libhidlbase",
-
                 "libutils",
-
                 "liblog",
-
                 "libcutils",
-
                 "libkeymasterdeviceutils",
-
                 "libqcbor",
-
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
     },
@@ -444,31 +420,18 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/hw/android.hardware.keymaster@3.0-impl-qti.so",
             ],
             shared_libs: [
-
                 "liblog",
-
                 "libcrypto",
-
                 "libhidlbase",
-
                 "libutils",
-
                 "libcutils",
-
                 "libqcbor",
-
                 "libkeymasterdeviceutils",
-
                 "android.hardware.keymaster@3.0",
-
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
         android_arm64: {
@@ -476,31 +439,18 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/hw/android.hardware.keymaster@3.0-impl-qti.so",
             ],
             shared_libs: [
-
                 "liblog",
-
                 "libcrypto",
-
                 "libhidlbase",
-
                 "libutils",
-
                 "libcutils",
-
                 "libqcbor",
-
                 "libkeymasterdeviceutils",
-
                 "android.hardware.keymaster@3.0",
-
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
     },
@@ -822,94 +772,6 @@ cc_prebuilt_library_shared {
                 "libgsl",
                 "libc++",
                 "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libadsp_default_listener",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libadsp_default_listener.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libadsprpc",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libadsp_default_listener.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libadsprpc",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libadsprpc",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libadsprpc.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "libhardware",
-                "libutils",
-                "vendor.qti.hardware.dsp@1.0",
-                "liblog",
-                "libc",
-                "libcutils",
-                "libion",
-                "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libadsprpc.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "libhardware",
-                "libutils",
-                "vendor.qti.hardware.dsp@1.0",
-                "liblog",
-                "libc",
-                "libcutils",
-                "libion",
-                "libc++",
                 "libm",
                 "libdl",
             ],
@@ -1288,25 +1150,15 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libkeymasterprovision.so",
             ],
             shared_libs: [
-
                 "liblog",
-
                 "libcrypto",
-
                 "libkeymasterdeviceutils",
-
                 "libkeymasterutils",
-
                 "libqcbor",
-
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
         android_arm64: {
@@ -1314,25 +1166,15 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libkeymasterprovision.so",
             ],
             shared_libs: [
-
                 "liblog",
-
                 "libcrypto",
-
                 "libkeymasterdeviceutils",
-
                 "libkeymasterutils",
-
                 "libqcbor",
-
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
     },
@@ -1487,55 +1329,6 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libc++",
                 "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libmdsprpc",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libmdsprpc.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "libhardware",
-                "libutils",
-                "vendor.qti.hardware.dsp@1.0",
-                "liblog",
-                "libc",
-                "libcutils",
-                "libion",
-                "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libmdsprpc.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "libhardware",
-                "libutils",
-                "vendor.qti.hardware.dsp@1.0",
-                "liblog",
-                "libc",
-                "libcutils",
-                "libion",
-                "libc++",
                 "libm",
                 "libdl",
             ],
@@ -2327,7 +2120,6 @@ cc_prebuilt_library_shared {
                 "libqmi_client_qmux",
                 "libdiag",
                 "libdsutils",
-                "libqmiservices",
                 "libidl",
                 "liblog",
                 "libc++",
@@ -2419,7 +2211,6 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libdiag",
                 "libdsutils",
-                "libqmiservices",
                 "libqmi_client_qmux",
                 "libqmi_cci",
                 "libidl",
@@ -2467,7 +2258,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libdiag",
                 "libdsutils",
-                "libqmiservices",
                 "libidl",
                 "liblog",
                 "libcutils",
@@ -2638,7 +2428,6 @@ cc_prebuilt_library_shared {
                 "libqmi_client_qmux",
                 "libdiag",
                 "libdsutils",
-                "libqmiservices",
                 "libidl",
                 "liblog",
                 "libc++",
@@ -2746,6 +2535,41 @@ cc_prebuilt_library_shared {
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libqseed3.so",
+            ],
+            shared_libs: [
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libqsocket",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libqsocket.so",
+            ],
+            shared_libs: [
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqsocket.so",
             ],
             shared_libs: [
                 "libc++",
@@ -2976,55 +2800,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libsdsprpc",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libsdsprpc.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "libhardware",
-                "libutils",
-                "vendor.qti.hardware.dsp@1.0",
-                "liblog",
-                "libc",
-                "libcutils",
-                "libion",
-                "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libsdsprpc.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "libhardware",
-                "libutils",
-                "vendor.qti.hardware.dsp@1.0",
-                "liblog",
-                "libc",
-                "libcutils",
-                "libion",
-                "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libsensor1",
     owner: "xiaomi",
     strip: {
@@ -3216,102 +2991,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libvideoutils.so",
             ],
             shared_libs: [
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "sensors.ssc",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/sensors.ssc.so",
-            ],
-            shared_libs: [
-                "libqmi",
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libhardware",
-                "libsensor1",
-                "libsensor_reg",
-                "libdiag",
-                "libpower",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/sensors.ssc.so",
-            ],
-            shared_libs: [
-                "libqmi",
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libhardware",
-                "libsensor1",
-                "libsensor_reg",
-                "libdiag",
-                "libpower",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.dsp@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/vendor.qti.hardware.dsp@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.dsp@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
                 "libcutils",
                 "libc++",
                 "libc",
@@ -4481,37 +4160,6 @@ cc_prebuilt_library_shared {
                 "libdiag",
                 "libc++",
                 "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libcdsprpc",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libcdsprpc.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "libhardware",
-                "libutils",
-                "vendor.qti.hardware.dsp@1.0",
-                "liblog",
-                "libc",
-                "libcutils",
-                "libion",
-                "libc++",
                 "libm",
                 "libdl",
             ],
@@ -22024,35 +21672,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.qualcomm.qti.dpm.api@1.0_vendor",
-    stem: "com.qualcomm.qti.dpm.api@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/com.qualcomm.qti.dpm.api@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.imscmservice@1.0_vendor",
     stem: "com.qualcomm.qti.imscmservice@1.0",
     owner: "xiaomi",
@@ -22123,7 +21742,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/com.qualcomm.qti.imscmservice@2.1.so",
             ],
             shared_libs: [
-                "com.qualcomm.qti.imscmservice@2.0",
+                "com.qualcomm.qti.imscmservice@2.0_vendor",
                 "libhidlbase",
                 "liblog",
                 "libutils",
@@ -22153,8 +21772,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/com.qualcomm.qti.imscmservice@2.2.so",
             ],
             shared_libs: [
-                "com.qualcomm.qti.imscmservice@2.0",
-                "com.qualcomm.qti.imscmservice@2.1",
+                "com.qualcomm.qti.imscmservice@2.0_vendor",
+                "com.qualcomm.qti.imscmservice@2.1_vendor",
                 "libhidlbase",
                 "liblog",
                 "libutils",
@@ -22294,7 +21913,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.bluetooth@1.0-impl-qti",
+    name: "android.hardware.gnss-aidl-impl-qti",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -22302,20 +21921,19 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so",
+                "proprietary/vendor/lib64/hw/android.hardware.gnss-aidl-impl-qti.so",
             ],
             shared_libs: [
                 "libbase",
-                "libcutils",
-                "libhidlbase",
+                "libbinder_ndk",
+                "android.hardware.gnss-V7-ndk",
+                "android.hardware.health-V1-ndk",
                 "liblog",
+                "libcutils",
                 "libutils",
-                "libdiag",
-                "libqmiservices",
-                "libqmi_cci",
-                "libbtnv",
-                "android.hardware.bluetooth@1.0",
-                "libsoc_helper",
+                "libloc_core",
+                "libgps.utils",
+                "liblocation_api",
                 "libc++",
                 "libc",
                 "libm",
@@ -22423,7 +22041,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "fingerprint.sdm660",
+    name: "vendor.qti.hardware.alarm-impl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -22431,92 +22049,17 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/hw/fingerprint.sdm660.so",
+                "proprietary/vendor/lib64/hw/vendor.qti.hardware.alarm-impl.so",
             ],
             shared_libs: [
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.gnss@4.3-impl",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/vendor.qti.gnss@4.3-impl.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libhidlbase",
-                "libutils",
-                "android.hardware.gnss@1.0",
-                "android.hardware.gnss@1.1",
-                "vendor.qti.gnss@1.0",
-                "vendor.qti.gnss@1.1",
-                "vendor.qti.gnss@1.2",
-                "vendor.qti.gnss@2.0",
-                "vendor.qti.gnss@2.1",
-                "vendor.qti.gnss@3.0",
-                "vendor.qti.gnss@4.0",
-                "vendor.qti.gnss@4.1",
-                "vendor.qti.gnss@4.2",
-                "vendor.qti.gnss@4.3",
-                "libloc_core",
-                "libgps.utils",
-                "liblocation_api",
-                "liblocationservice_glue",
-                "liblbs_core",
-                "libdataitems",
-                "liblocationservice",
-                "libxtadapter",
-                "libizat_core",
-                "libizat_client_api",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.alarm@1.0-impl",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/vendor.qti.hardware.alarm@1.0-impl.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
                 "libutils",
                 "liblog",
                 "libcutils",
                 "libhardware",
                 "libbase",
-                "vendor.qti.hardware.alarm@1.0",
+                "vendor.qti.hardware.alarm-V1-ndk",
+                "libbinder",
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -22531,7 +22074,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.bluetooth_sar@1.1-impl",
+    name: "vendor.qti.hardware.soter-impl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -22539,82 +22082,17 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@1.1-impl.so",
+                "proprietary/vendor/lib64/hw/vendor.qti.hardware.soter-impl.so",
             ],
             shared_libs: [
-                "libhidlbase",
-                "libutils",
-                "liblog",
-                "libbase",
-                "libcutils",
-                "vendor.qti.hardware.bluetooth_sar@1.0",
-                "vendor.qti.hardware.bluetooth_sar@1.1",
-                "android.hardware.bluetooth@1.0-impl-qti",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.btconfigstore@2.0-impl",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/vendor.qti.hardware.btconfigstore@2.0-impl.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "vendor.qti.hardware.btconfigstore@2.0",
-                "android.hardware.bluetooth@1.0-impl-qti",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.soter@1.0-impl",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/vendor.qti.hardware.soter@1.0-impl.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
                 "libutils",
                 "libcutils",
                 "libcrypto",
                 "libbase",
                 "liblog",
-                "vendor.qti.hardware.soter@1.0",
                 "libQSEEComAPI",
+                "vendor.qti.hardware.soter-V1-ndk",
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -22645,7 +22123,7 @@ cc_prebuilt_library_shared {
                 "libbase",
                 "libutils",
                 "libhidlbase",
-                "com.qualcomm.qti.imscmservice@2.0",
+                "com.qualcomm.qti.imscmservice@2.0_vendor",
                 "lib-imsdpl",
                 "lib-imsqimf",
                 "lib-imsxml",
@@ -22749,13 +22227,13 @@ cc_prebuilt_library_shared {
                 "libqti_vndfwk_detect",
                 "lib-rcsconfig",
                 "libidl",
-                "com.qualcomm.qti.imscmservice@2.0",
+                "com.qualcomm.qti.imscmservice@2.0_vendor",
                 "com.qualcomm.qti.uceservice@2.0_vendor",
                 "com.qualcomm.qti.uceservice@2.1_vendor",
                 "com.qualcomm.qti.uceservice@2.2_vendor",
                 "com.qualcomm.qti.uceservice@2.3_vendor",
-                "com.qualcomm.qti.imscmservice@2.1",
-                "com.qualcomm.qti.imscmservice@2.2",
+                "com.qualcomm.qti.imscmservice@2.1_vendor",
+                "com.qualcomm.qti.imscmservice@2.2_vendor",
                 "vendor.qti.ims.callinfo@1.0_vendor",
                 "vendor.qti.ims.rcsconfig@2.0_vendor",
                 "vendor.qti.ims.rcsconfig@2.1",
@@ -22797,9 +22275,9 @@ cc_prebuilt_library_shared {
                 "libqmi_cci",
                 "libqti_vndfwk_detect",
                 "libidl",
-                "com.qualcomm.qti.imscmservice@2.0",
-                "com.qualcomm.qti.imscmservice@2.1",
-                "com.qualcomm.qti.imscmservice@2.2",
+                "com.qualcomm.qti.imscmservice@2.0_vendor",
+                "com.qualcomm.qti.imscmservice@2.1_vendor",
+                "com.qualcomm.qti.imscmservice@2.2_vendor",
                 "com.qualcomm.qti.uceservice@2.0_vendor",
                 "com.qualcomm.qti.uceservice@2.1_vendor",
                 "com.qualcomm.qti.uceservice@2.2_vendor",
@@ -23062,7 +22540,7 @@ cc_prebuilt_library_shared {
                 "lib-siputility",
                 "libqti_vndfwk_detect",
                 "lib-imscmservice",
-                "com.qualcomm.qti.imscmservice@2.0",
+                "com.qualcomm.qti.imscmservice@2.0_vendor",
                 "com.qualcomm.qti.uceservice@2.0_vendor",
                 "libc++",
                 "libc",
@@ -23134,36 +22612,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libbt-hidlclient",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libbt-hidlclient.so",
-            ],
-            shared_libs: [
-                "libutils",
-                "libhidlbase",
-                "android.hardware.bluetooth@1.0",
-                "com.dsi.ant@1.0",
-                "vendor.qti.hardware.fm@1.0",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libbtnv",
     owner: "xiaomi",
     strip: {
@@ -23179,111 +22627,6 @@ cc_prebuilt_library_shared {
                 "libc",
                 "libm",
                 "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libcacertclient",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libcacertclient.so",
-            ],
-            shared_libs: [
-
-                "liblog",
-
-                "libutils",
-
-                "libcutils",
-
-                "libhidlbase",
-
-                "vendor.qti.hardware.cacert@1.0",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libcdfw",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libcdfw.so",
-            ],
-            shared_libs: [
-
-                "libgps.utils",
-
-                "liblog",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libcdfw_remote_api",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libcdfw_remote_api.so",
-            ],
-            shared_libs: [
-
-                "libgps.utils",
-
-                "liblog",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
             ],
         },
     },
@@ -23310,31 +22653,31 @@ cc_prebuilt_library_shared {
                 "libnetutils",
                 "libutils",
                 "libcneapiclient",
-                "libqmiservices",
+                "libqmiservices-v37",
                 "libqmi_cci",
-                "libqti_vndfwk_detect",
+                "libqti_vndfwk_detect_vendor",
+                "libbinder",
+                "libbinder_ndk",
                 "libhardware_legacy",
                 "libhidlbase",
                 "libnl",
                 "libidl",
-                "vendor.qti.hardware.data.cne.internal.server@1.0_vendor",
-                "vendor.qti.hardware.data.cne.internal.api@1.0_vendor",
-                "vendor.qti.hardware.data.cne.internal.constants@1.0_vendor",
-                "vendor.qti.hardware.data.latency@1.0_vendor",
-                "vendor.qti.hardware.data.lce@1.0",
+                "libshsc",
+                "libdsutils",
                 "libandroid_net",
-                "vendor.qti.data.factory@2.0",
-                "vendor.qti.data.factory@2.1",
-                "vendor.qti.data.factory@2.2",
-                "vendor.qti.data.factory@2.3",
-                "vendor.qti.hardware.data.qmi@1.0_vendor",
-                "vendor.qti.hardware.data.dynamicdds@1.0_vendor",
-                "vendor.qti.ims.rcsconfig@1.0_vendor",
-                "vendor.qti.ims.rcsconfig@1.1",
-                "vendor.qti.latency@2.0",
-                "vendor.qti.latency@2.1",
-                "vendor.qti.hardware.mwqemadapter@1.0_vendor",
-                "vendor.qti.data.mwqem@1.0",
+                "android.hardware.wifi.supplicant-V3-ndk",
+                "android.hardware.wifi.hostapd-V2-ndk",
+                "vendor.qti.data.factoryservice-V3-ndk",
+                "vendor.qti.hardware.data.dynamicddsaidlservice-V1-ndk",
+                "vendor.qti.hardware.data.qmiaidlservice-V1-ndk",
+                "vendor.qti.hardware.data.flowaidlservice-V1-ndk",
+                "vendor.qti.hardware.data.lceaidlservice-V1-ndk",
+                "vendor.qti.latencyaidlservice-V1-ndk",
+                "vendor.qti.data.mwqemaidlservice-V1-ndk",
+                "vendor.qti.hardware.data.cneaidlservice.internal.server-V2-ndk",
+                "vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk",
+                "vendor.qti.hardware.data.cneaidlservice.internal.api-V2-ndk",
+                "vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk",
                 "libwpa_client",
                 "libc++",
                 "libc",
@@ -23362,14 +22705,12 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libcutils",
                 "libnetutils",
+                "libbinder",
+                "libbinder_ndk",
                 "libutils",
                 "libdiag",
                 "liblog",
-                "libhidlbase",
-                "vendor.qti.hardware.data.cne.internal.api@1.0_vendor",
-                "vendor.qti.data.factory@2.0",
-                "vendor.qti.data.factory@2.1",
-                "vendor.qti.data.factory@2.2",
+                "vendor.qti.data.factoryservice-V3-ndk",
                 "libandroid_net",
                 "libc++",
                 "libc",
@@ -23447,52 +22788,13 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libxml",
-                "libdsutils",
                 "libdiag",
+                "libdsutils",
                 "liblog",
                 "libc++",
                 "libc",
                 "libm",
                 "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libdataitems",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libdataitems.so",
-            ],
-            shared_libs: [
-
-                "libutils",
-
-                "libcutils",
-
-                "libgps.utils",
-
-                "liblog",
-
-                "libloc_core",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
             ],
         },
     },
@@ -23515,38 +22817,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libcutils",
                 "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libdpmqmihal",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libdpmqmihal.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libcutils",
-                "libbase",
-                "libutils",
-                "libhardware_legacy",
-                "libhardware",
-                "com.qualcomm.qti.dpm.api@1.0_vendor",
                 "libc++",
                 "libc",
                 "libm",
@@ -23657,7 +22927,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libgdtap",
+    name: "libfdwrapper_vendor",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -23665,32 +22935,15 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libgdtap.so",
+                "proprietary/vendor/lib64/libfdwrapper_vendor.so",
             ],
             shared_libs: [
-
-                "libutils",
-
-                "libcutils",
-
-                "libgps.utils",
-
                 "liblog",
-
-                "libloc_core",
-
-                "libizat_core",
-
-                "liblbs_core",
-
+                "libutils",
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
     },
@@ -23753,6 +23006,65 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libgnss",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libgnss.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "liblog",
+                "libloc_core",
+                "libgps.utils",
+                "libloc_base_util",
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libgps.utils",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libgps.utils.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "liblog",
+                "libprocessgroup",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libizat_client_api",
     owner: "xiaomi",
     strip: {
@@ -23764,19 +23076,14 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libizat_client_api.so",
             ],
             shared_libs: [
-
                 "liblog",
-
                 "libgps.utils",
-
+                "libloc_base_util",
+                "libloc_mq_client",
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
     },
@@ -23797,54 +23104,23 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libizat_core.so",
             ],
             shared_libs: [
-
                 "libutils",
-
                 "libcutils",
-
                 "libloc_core",
-
                 "libgps.utils",
-
                 "libloc_api_v02",
-
+                "libloc_util",
+                "libloc_base_util",
+                "libloc_mq_client",
+                "libwifiobserver",
+                "libizat_client_api",
+                "liblocation_api",
+                "liblowi_common",
+                "libbinder_ndk",
+                "libcrypto",
+                "libz",
                 "libsqlite",
-
                 "liblog",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libjnihelper",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libjnihelper.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libqmiservices",
-                "libqmi_cci",
-                "libcacertclient",
                 "libc++",
                 "libc",
                 "libm",
@@ -23895,39 +23171,22 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/liblbs_core.so",
             ],
             shared_libs: [
-
                 "liblog",
-
                 "libutils",
-
                 "libcutils",
-
                 "libizat_core",
-
                 "libloc_core",
-
                 "libgps.utils",
-
                 "libcrypto",
-
                 "libsqlite",
-
+                "libloc_base_util",
                 "libloc_api_v02",
-
-                "libmdmdetect",
-
                 "libperipheral_client",
-
-                "libpdmapper",
-
+                "libmdmdetect",
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
     },
@@ -23948,29 +23207,17 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libloc_api_v02.so",
             ],
             shared_libs: [
-
                 "libutils",
-
                 "libcutils",
-
                 "libqmi_cci",
-
                 "libqmi_common_so",
-
                 "libloc_core",
-
                 "libgps.utils",
-
                 "liblog",
-
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
     },
@@ -23980,7 +23227,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libloc_api_wds",
+    name: "libloc_base_util",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -23988,17 +23235,179 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libloc_api_wds.so",
+                "proprietary/vendor/lib64/libloc_base_util.so",
             ],
             shared_libs: [
+                "libsqlite",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libloc_core",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libloc_core.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
                 "libgps.utils",
-                "libidl",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libloc_mq_client",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libloc_mq_client.so",
+            ],
+            shared_libs: [
+                "libc",
+                "liblog",
+                "libcutils",
+                "libgps.utils",
+                "libloc_base_util",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libloc_nanopb",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libloc_nanopb.so",
+            ],
+            shared_libs: [
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libloc_qwes_iface",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libloc_qwes_iface.so",
+            ],
+            shared_libs: [
+                "libutils",
                 "libcutils",
                 "liblog",
+                "libgps.utils",
+                "libqcbor",
+                "libminksocket_vendor",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libloc_util",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libloc_util.so",
+            ],
+            shared_libs: [
                 "libutils",
-                "liblocation_api",
-                "libqmi_cci",
-                "libqmi_common_so",
+                "libcutils",
+                "liblog",
+                "libgps.utils",
+                "android.frameworks.location.altitude-V2-ndk",
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "liblocation_api",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/liblocation_api.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "libgps.utils",
+                "liblog",
                 "libc++",
                 "libc",
                 "libm",
@@ -24023,33 +23432,22 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/liblocationservice.so",
             ],
             shared_libs: [
-
                 "libcutils",
-
                 "liblog",
-
                 "libloc_core",
-
                 "libgps.utils",
-
                 "liblbs_core",
-
-                "libdataitems",
-
                 "liblowi_client",
-
                 "libizat_core",
-
                 "liblocation_api",
-
+                "libloc_base_util",
+                "libloc_mq_client",
+                "liblowi_common",
+                "libwifiobserver",
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
     },
@@ -24070,35 +23468,18 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/liblocationservice_glue.so",
             ],
             shared_libs: [
-
                 "liblocationservice",
-
                 "libcutils",
-
                 "liblog",
-
                 "libloc_core",
-
                 "libgps.utils",
-
-                "libhardware_legacy",
-
                 "liblbs_core",
-
-                "libdataitems",
-
                 "liblocation_api",
-
                 "libutils",
-
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
     },
@@ -24119,21 +23500,17 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/liblowi_client.so",
             ],
             shared_libs: [
-
                 "libutils",
-
                 "libcutils",
-
                 "liblog",
-
+                "libgps.utils",
+                "libloc_base_util",
+                "libloc_mq_client",
+                "liblowi_common",
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
     },
@@ -24143,7 +23520,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "liblowi_wifihal",
+    name: "liblowi_common",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -24151,28 +23528,15 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/liblowi_wifihal.so",
+                "proprietary/vendor/lib64/liblowi_common.so",
             ],
             shared_libs: [
-
-                "liblowi_client",
-
-                "libcutils",
-
-                "libutils",
-
                 "liblog",
-
-                "libgps.utils",
-
+                "libloc_base_util",
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
     },
@@ -24201,6 +23565,85 @@ cc_prebuilt_library_shared {
                 "libqmi_common_so",
                 "libqmi_client_helper",
                 "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmdsprpc",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libmdsprpc.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libhardware",
+                "libutils",
+                "vendor.qti.hardware.dsp@1.0",
+                "liblog",
+                "libc",
+                "libcutils",
+                "libion",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmdsprpc.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libhardware",
+                "libutils",
+                "vendor.qti.hardware.dsp@1.0",
+                "liblog",
+                "libc",
+                "libcutils",
+                "libion",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libminksocket_vendor",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libminksocket_vendor.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libqrtr",
+                "libvmmem",
+                "libdmabufheap",
+                "libfdwrapper_vendor",
                 "libc++",
                 "libc",
                 "libm",
@@ -24456,6 +23899,37 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libpal_net_if",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libpal_net_if.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "libgps.utils",
+                "liblog",
+                "libandroid_net",
+                "libcrypto",
+                "libssl",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libpdmapper",
     owner: "xiaomi",
     strip: {
@@ -24537,75 +24011,6 @@ cc_prebuilt_library_shared {
                 "libc",
                 "libm",
                 "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libpersistence",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libpersistence.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libqcc_file_agent",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libqcc_file_agent.so",
-            ],
-            shared_libs: [
-
-                "libcutils",
-
-                "liblog",
-
-                "libutils",
-
-                "libbase",
-
-                "libfmq",
-
-                "libhidlbase",
-
-                "vendor.qti.hardware.qccsyshal@1.0",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
             ],
         },
     },
@@ -24722,7 +24127,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libqsocket",
+    name: "libqmiservices-v37",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -24730,9 +24135,10 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libqsocket.so",
+                "proprietary/vendor/lib64/libqmiservices-v37.so",
             ],
             shared_libs: [
+                "libidl",
                 "libc++",
                 "libc",
                 "libm",
@@ -24868,7 +24274,7 @@ cc_prebuilt_library_shared {
                 "libdsi_netctrl",
                 "libqdp",
                 "liblqe",
-                "vendor.qti.hardware.data.iwlan@1.0_vendor",
+                "vendor.qti.hardware.data.iwlan@1.0",
                 "vendor.qti.hardware.data.connection@1.0_vendor",
                 "vendor.qti.hardware.data.connection@1.1_vendor",
                 "libc++",
@@ -25039,6 +24445,55 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libsdsprpc",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libsdsprpc.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libhardware",
+                "libutils",
+                "vendor.qti.hardware.dsp@1.0",
+                "liblog",
+                "libc",
+                "libcutils",
+                "libion",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libsdsprpc.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libhardware",
+                "libutils",
+                "vendor.qti.hardware.dsp@1.0",
+                "liblog",
+                "libc",
+                "libcutils",
+                "libion",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libsettings",
     owner: "xiaomi",
     strip: {
@@ -25055,6 +24510,31 @@ cc_prebuilt_library_shared {
                 "libc++",
                 "libdiag",
                 "libprotobuf-cpp-full-21.7",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libshsc",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libshsc.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc++",
                 "libc",
                 "libm",
                 "libdl",
@@ -25108,6 +24588,66 @@ cc_prebuilt_library_shared {
                 "libdiag",
                 "liblog",
                 "libQSEEComAPI",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libsynergy_loc_api",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libsynergy_loc_api.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "libqmi_cci",
+                "libqmi_common_so",
+                "libloc_core",
+                "libgps.utils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libsys_info_cache",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libsys_info_cache.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "libgps.utils",
+                "libloc_core",
+                "liblog",
                 "libc++",
                 "libc",
                 "libm",
@@ -25213,6 +24753,63 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libvmmem",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libvmmem.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libbase",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libwifiobserver",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libwifiobserver.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libloc_core",
+                "libgps.utils",
+                "liblowi_client",
+                "libloc_base_util",
+                "liblowi_common",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libwms",
     owner: "xiaomi",
     strip: {
@@ -25225,17 +24822,15 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libcne",
-                "libqmiservices",
+                "libqmiservices-v37",
                 "libqmi_cci",
                 "liblog",
                 "libcneoplookup",
                 "libandroid_net",
                 "libutils",
-                "vendor.qti.hardware.data.cne.internal.api@1.0_vendor",
-                "vendor.qti.hardware.data.cne.internal.server@1.0_vendor",
-                "vendor.qti.hardware.data.latency@1.0_vendor",
-                "vendor.qti.latency@2.0",
-                "vendor.qti.hardware.mwqemadapter@1.0_vendor",
+                "vendor.qti.hardware.data.cneaidlservice.internal.server-V2-ndk",
+                "vendor.qti.hardware.data.cneaidlservice.internal.api-V2-ndk",
+                "vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -25272,11 +24867,14 @@ cc_prebuilt_library_shared {
                 "libxml",
                 "libxml2",
                 "libandroid_net",
-                "libqti_vndfwk_detect",
-                "vendor.qti.hardware.data.cne.internal.server@1.0_vendor",
-                "vendor.qti.hardware.data.cne.internal.api@1.0_vendor",
-                "vendor.qti.hardware.mwqemadapter@1.0_vendor",
-                "libwpa_client",
+                "libqti_vndfwk_detect_vendor",
+                "vendor.qti.hardware.data.cneaidlservice.internal.server-V2-ndk",
+                "vendor.qti.hardware.data.cneaidlservice.internal.api-V2-ndk",
+                "vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk",
+                "libprotobuf-cpp-lite",
+                "libcrypto",
+                "libbinder_ndk",
+                "libz",
                 "libc++",
                 "libc",
                 "libm",
@@ -25308,43 +24906,6 @@ cc_prebuilt_library_shared {
                 "libc",
                 "libm",
                 "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libxtadapter",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libxtadapter.so",
-            ],
-            shared_libs: [
-
-                "libgps.utils",
-
-                "liblog",
-
-                "libloc_core",
-
-                "libizat_core",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
             ],
         },
     },
@@ -25570,7 +25131,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.data.factory@2.0",
+    name: "vendor.libdpmctmgr",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -25578,20 +25139,15 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.data.factory@2.0.so",
+                "proprietary/vendor/lib64/vendor.libdpmctmgr.so",
             ],
             shared_libs: [
-                "vendor.qti.hardware.data.cne.internal.api@1.0_vendor",
-                "vendor.qti.hardware.data.cne.internal.constants@1.0_vendor",
-                "vendor.qti.hardware.data.cne.internal.server@1.0_vendor",
-                "vendor.qti.hardware.data.dynamicdds@1.0_vendor",
-                "vendor.qti.hardware.data.qmi@1.0_vendor",
-                "vendor.qti.ims.rcsconfig@1.0_vendor",
-                "vendor.qti.latency@2.0",
-                "libhidlbase",
-                "liblog",
-                "libutils",
+                "libdiag",
+                "libbinder",
                 "libcutils",
+                "libutils",
+                "vendor.libdpmframework",
+                "vendor.qti.hardware.dpmaidlservice-V1-ndk_vendor",
                 "libc++",
                 "libc",
                 "libm",
@@ -25605,7 +25161,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.data.factory@2.1",
+    name: "vendor.libdpmfdmgr",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -25613,23 +25169,15 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.data.factory@2.1.so",
+                "proprietary/vendor/lib64/vendor.libdpmfdmgr.so",
             ],
             shared_libs: [
-                "vendor.qti.data.factory@2.0",
-                "vendor.qti.data.slm@1.0",
-                "vendor.qti.hardware.data.cne.internal.api@1.0_vendor",
-                "vendor.qti.hardware.data.cne.internal.constants@1.0_vendor",
-                "vendor.qti.hardware.data.cne.internal.server@1.0_vendor",
-                "vendor.qti.hardware.data.dynamicdds@1.0_vendor",
-                "vendor.qti.hardware.data.qmi@1.0_vendor",
-                "vendor.qti.ims.rcsconfig@1.0_vendor",
-                "vendor.qti.ims.rcsconfig@1.1",
-                "vendor.qti.latency@2.0",
-                "libhidlbase",
-                "liblog",
-                "libutils",
+                "libdiag",
+                "libbinder",
                 "libcutils",
+                "libutils",
+                "vendor.libdpmframework",
+                "vendor.qti.hardware.dpmaidlservice-V1-ndk_vendor",
                 "libc++",
                 "libc",
                 "libm",
@@ -25643,7 +25191,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.data.factory@2.2",
+    name: "vendor.libdpmframework",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -25651,25 +25199,19 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.data.factory@2.2.so",
+                "proprietary/vendor/lib64/vendor.libdpmframework.so",
             ],
             shared_libs: [
-                "vendor.qti.data.factory@2.0",
-                "vendor.qti.data.factory@2.1",
-                "vendor.qti.data.mwqem@1.0",
-                "vendor.qti.data.slm@1.0",
-                "vendor.qti.hardware.data.cne.internal.api@1.0_vendor",
-                "vendor.qti.hardware.data.cne.internal.constants@1.0_vendor",
-                "vendor.qti.hardware.data.cne.internal.server@1.0_vendor",
-                "vendor.qti.hardware.data.dynamicdds@1.0_vendor",
-                "vendor.qti.hardware.data.qmi@1.0_vendor",
-                "vendor.qti.ims.rcsconfig@1.0_vendor",
-                "vendor.qti.ims.rcsconfig@1.1",
-                "vendor.qti.latency@2.0",
-                "libhidlbase",
-                "liblog",
-                "libutils",
+                "libdiag",
+                "libbinder",
                 "libcutils",
+                "libbinder_ndk",
+                "libutils",
+                "liblog",
+                "libqmi_cci",
+                "libqmi_client_helper",
+                "libqmiservices-v37",
+                "vendor.qti.hardware.dpmaidlservice-V1-ndk_vendor",
                 "libc++",
                 "libc",
                 "libm",
@@ -25683,7 +25225,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.data.factory@2.3",
+    name: "vendor.libdpmtcm",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -25691,27 +25233,18 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.data.factory@2.3.so",
+                "proprietary/vendor/lib64/vendor.libdpmtcm.so",
             ],
             shared_libs: [
-                "vendor.qti.data.factory@2.0",
-                "vendor.qti.data.factory@2.1",
-                "vendor.qti.data.factory@2.2",
-                "vendor.qti.data.mwqem@1.0",
-                "vendor.qti.data.slm@1.0",
-                "vendor.qti.hardware.data.cne.internal.api@1.0_vendor",
-                "vendor.qti.hardware.data.cne.internal.constants@1.0_vendor",
-                "vendor.qti.hardware.data.cne.internal.server@1.0_vendor",
-                "vendor.qti.hardware.data.dynamicdds@1.0_vendor",
-                "vendor.qti.hardware.data.lce@1.0",
-                "vendor.qti.hardware.data.qmi@1.0_vendor",
-                "vendor.qti.ims.rcsconfig@1.0_vendor",
-                "vendor.qti.ims.rcsconfig@1.1",
-                "vendor.qti.latency@2.0",
-                "libhidlbase",
-                "liblog",
-                "libutils",
+                "libdiag",
+                "libbinder",
                 "libcutils",
+                "libutils",
+                "libhidlbase",
+                "libhardware",
+                "libhardware_legacy",
+                "vendor.libdpmframework",
+                "vendor.qti.hardware.dpmaidlservice-V1-ndk_vendor",
                 "libc++",
                 "libc",
                 "libm",
@@ -25725,7 +25258,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.data.mwqem@1.0",
+    name: "vendor.qti.imsrtpservice@3.0_vendor",
+    stem: "vendor.qti.imsrtpservice@3.0",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -25733,7 +25267,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.data.mwqem@1.0.so",
+                "proprietary/vendor/lib64/vendor.qti.imsrtpservice@3.0.so",
             ],
             shared_libs: [
                 "libhidlbase",
@@ -25753,7 +25287,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.data.slm@1.0",
+    name: "vendor.qti.imsrtpservice@3.0-service-Impl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -25761,394 +25295,168 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.data.slm@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.gnss@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.gnss@1.0.so",
-            ],
-            shared_libs: [
-
-                "android.hardware.gnss@1.0",
-
-                "libhidlbase",
-
-                "liblog",
-
-                "libutils",
-
-                "libcutils",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.gnss@1.1",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.gnss@1.1.so",
-            ],
-            shared_libs: [
-
-                "android.hardware.gnss@1.0",
-
-                "vendor.qti.gnss@1.0",
-
-                "libhidlbase",
-
-                "liblog",
-
-                "libutils",
-
-                "libcutils",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.gnss@1.2",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.gnss@1.2.so",
-            ],
-            shared_libs: [
-
-                "android.hardware.gnss@1.0",
-
-                "vendor.qti.gnss@1.0",
-
-                "vendor.qti.gnss@1.1",
-
-                "libhidlbase",
-
-                "liblog",
-
-                "libutils",
-
-                "libcutils",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.gnss@2.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.gnss@2.0.so",
-            ],
-            shared_libs: [
-
-                "android.hardware.gnss@1.0",
-
-                "vendor.qti.gnss@1.0",
-
-                "vendor.qti.gnss@1.1",
-
-                "vendor.qti.gnss@1.2",
-
-                "libhidlbase",
-
-                "liblog",
-
-                "libutils",
-
-                "libcutils",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.gnss@2.1",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.gnss@2.1.so",
-            ],
-            shared_libs: [
-
-                "android.hardware.gnss@1.0",
-
-                "vendor.qti.gnss@1.0",
-
-                "vendor.qti.gnss@1.1",
-
-                "vendor.qti.gnss@1.2",
-
-                "vendor.qti.gnss@2.0",
-
-                "libhidlbase",
-
-                "liblog",
-
-                "libutils",
-
-                "libcutils",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.gnss@3.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.gnss@3.0.so",
-            ],
-            shared_libs: [
-
-                "android.hardware.gnss@1.0",
-
-                "vendor.qti.gnss@1.0",
-
-                "vendor.qti.gnss@1.1",
-
-                "vendor.qti.gnss@1.2",
-
-                "vendor.qti.gnss@2.0",
-
-                "vendor.qti.gnss@2.1",
-
-                "libhidlbase",
-
-                "liblog",
-
-                "libutils",
-
-                "libcutils",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.gnss@4.1",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.gnss@4.1.so",
-            ],
-            shared_libs: [
-                "android.hardware.gnss@1.0",
-                "vendor.qti.gnss@1.0",
-                "vendor.qti.gnss@1.1",
-                "vendor.qti.gnss@1.2",
-                "vendor.qti.gnss@2.0",
-                "vendor.qti.gnss@2.1",
-                "vendor.qti.gnss@3.0",
-                "vendor.qti.gnss@4.0",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.gnss@4.2",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.gnss@4.2.so",
-            ],
-            shared_libs: [
-                "android.hardware.gnss@1.0",
-                "vendor.qti.gnss@1.0",
-                "vendor.qti.gnss@1.1",
-                "vendor.qti.gnss@1.2",
-                "vendor.qti.gnss@2.0",
-                "vendor.qti.gnss@2.1",
-                "vendor.qti.gnss@3.0",
-                "vendor.qti.gnss@4.0",
-                "vendor.qti.gnss@4.1",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.gnss@4.3-service",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.gnss@4.3-service.so",
+                "proprietary/vendor/lib64/vendor.qti.imsrtpservice@3.0-service-Impl.so",
             ],
             shared_libs: [
                 "liblog",
                 "libcutils",
                 "libbase",
                 "libutils",
+                "libhardware_legacy",
+                "libhardware",
+                "libhidlbase",
+                "libdiag",
+                "vendor.qti.imsrtpservice@3.0_vendor",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.data.factoryservice-V3-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.data.factoryservice-V3-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "vendor.qti.hardware.data.dynamicddsaidlservice-V1-ndk",
+                "vendor.qti.hardware.data.qmiaidlservice-V1-ndk",
+                "vendor.qti.hardware.data.lceaidlservice-V1-ndk",
+                "vendor.qti.hardware.data.flowaidlservice-V1-ndk",
+                "vendor.qti.hardware.data.cneaidlservice.internal.api-V2-ndk",
+                "vendor.qti.hardware.data.cneaidlservice.internal.server-V2-ndk",
+                "vendor.qti.latencyaidlservice-V1-ndk",
+                "vendor.qti.data.mwqemaidlservice-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.data.mwqemaidlservice-V1-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.data.mwqemaidlservice-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.diaghal-V1-ndk_vendor",
+    stem: "vendor.qti.diaghal-V1-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.diaghal-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.hardware.common-V2-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.gnss-V10-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.gnss-V10-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.gnss-service",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.gnss-service.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "libbinder_ndk",
+                "vendor.qti.gnss-V10-ndk",
+                "liblog",
+                "libcutils",
+                "libutils",
+                "libloc_core",
                 "libgps.utils",
-                "libqti_vndfwk_detect",
-                "libhidlbase",
-                "android.hardware.gnss@1.0",
-                "android.hardware.gnss@1.1",
-                "android.hardware.gnss@2.0",
-                "vendor.qti.gnss@1.0",
-                "vendor.qti.gnss@1.1",
-                "vendor.qti.gnss@1.2",
-                "vendor.qti.gnss@2.0",
-                "vendor.qti.gnss@2.1",
-                "vendor.qti.gnss@3.0",
-                "vendor.qti.gnss@4.0",
-                "vendor.qti.gnss@4.1",
-                "vendor.qti.gnss@4.2",
-                "vendor.qti.gnss@4.3",
+                "liblocation_api",
+                "liblocationservice_glue",
+                "liblbs_core",
+                "liblocationservice",
+                "libizat_core",
+                "libizat_client_api",
+                "libloc_base_util",
+                "libloc_mq_client",
                 "libc++",
                 "libc",
                 "libm",
@@ -26162,7 +25470,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.gnss@4.3",
+    name: "vendor.qti.hardware.alarm-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26170,23 +25478,10 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.gnss@4.3.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.alarm-V1-ndk.so",
             ],
             shared_libs: [
-                "android.hardware.gnss@1.0",
-                "vendor.qti.gnss@1.0",
-                "vendor.qti.gnss@1.1",
-                "vendor.qti.gnss@1.2",
-                "vendor.qti.gnss@2.0",
-                "vendor.qti.gnss@2.1",
-                "vendor.qti.gnss@3.0",
-                "vendor.qti.gnss@4.0",
-                "vendor.qti.gnss@4.1",
-                "vendor.qti.gnss@4.2",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -26200,7 +25495,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.gnss@4.0",
+    name: "vendor.qti.hardware.data.cneaidlservice.internal.api-V2-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26208,64 +25503,11 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.gnss@4.0.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.data.cneaidlservice.internal.api-V2-ndk.so",
             ],
             shared_libs: [
-
-                "android.hardware.gnss@1.0",
-
-                "vendor.qti.gnss@1.0",
-
-                "vendor.qti.gnss@1.1",
-
-                "vendor.qti.gnss@1.2",
-
-                "vendor.qti.gnss@2.0",
-
-                "vendor.qti.gnss@2.1",
-
-                "vendor.qti.gnss@3.0",
-
-                "libhidlbase",
-
-                "liblog",
-
-                "libutils",
-
-                "libcutils",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.alarm@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.alarm@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
+                "libbinder_ndk",
+                "vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -26279,7 +25521,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.bluetooth_sar@1.0",
+    name: "vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26287,13 +25529,10 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk.so",
             ],
             shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -26307,7 +25546,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.bluetooth_sar@1.1",
+    name: "vendor.qti.hardware.data.cneaidlservice.internal.server-V2-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26315,140 +25554,11 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.1.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.data.cneaidlservice.internal.server-V2-ndk.so",
             ],
             shared_libs: [
-                "vendor.qti.hardware.bluetooth_sar@1.0",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.cacert@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.cacert@1.0.so",
-            ],
-            shared_libs: [
-
-                "libhidlbase",
-
-                "liblog",
-
-                "libutils",
-
-                "libcutils",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.cne.internal.api@1.0_vendor",
-    stem: "vendor.qti.hardware.data.cne.internal.api@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.data.cne.internal.api@1.0.so",
-            ],
-            shared_libs: [
-                "vendor.qti.hardware.data.cne.internal.constants@1.0_vendor",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.cne.internal.constants@1.0_vendor",
-    stem: "vendor.qti.hardware.data.cne.internal.constants@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.data.cne.internal.constants@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.cne.internal.server@1.0_vendor",
-    stem: "vendor.qti.hardware.data.cne.internal.server@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.data.cne.internal.server@1.0.so",
-            ],
-            shared_libs: [
-                "vendor.qti.hardware.data.cne.internal.constants@1.0_vendor",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
+                "libbinder_ndk",
+                "vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -26521,8 +25631,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.dynamicdds@1.0_vendor",
-    stem: "vendor.qti.hardware.data.dynamicdds@1.0",
+    name: "vendor.qti.hardware.data.dynamicddsaidlservice-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26530,13 +25639,10 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.data.dynamicdds@1.0.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.data.dynamicddsaidlservice-V1-ndk.so",
             ],
             shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -26550,8 +25656,32 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.iwlan@1.0_vendor",
-    stem: "vendor.qti.hardware.data.iwlan@1.0",
+    name: "vendor.qti.hardware.data.flowaidlservice-V1-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.hardware.data.flowaidlservice-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.data.iwlan@1.0",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26584,8 +25714,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.latency@1.0_vendor",
-    stem: "vendor.qti.hardware.data.latency@1.0",
+    name: "vendor.qti.hardware.data.lceaidlservice-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26593,13 +25722,10 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.data.latency@1.0.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.data.lceaidlservice-V1-ndk.so",
             ],
             shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -26613,7 +25739,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.lce@1.0",
+    name: "vendor.qti.hardware.data.qmiaidlservice-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26621,13 +25747,10 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.data.lce@1.0.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.data.qmiaidlservice-V1-ndk.so",
             ],
             shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -26641,8 +25764,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.qmi@1.0_vendor",
-    stem: "vendor.qti.hardware.data.qmi@1.0",
+    name: "vendor.qti.hardware.dpmaidlservice-V1-ndk_vendor",
+    stem: "vendor.qti.hardware.dpmaidlservice-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26650,7 +25773,47 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.data.qmi@1.0.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.dpmaidlservice-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.dsp@1.0",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/vendor.qti.hardware.dsp@1.0.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.hardware.dsp@1.0.so",
             ],
             shared_libs: [
                 "libhidlbase",
@@ -26664,7 +25827,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -26698,7 +25861,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.qccsyshal@1.0",
+    name: "vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26706,26 +25869,14 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.qccsyshal@1.0.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk.so",
             ],
             shared_libs: [
-
-                "libhidlbase",
-
-                "liblog",
-
-                "libutils",
-
-                "libcutils",
-
+                "libbinder_ndk",
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
     },
@@ -27659,7 +26810,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.slmadapter@1.0",
+    name: "vendor.qti.hardware.soter-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -27667,41 +26818,10 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.slmadapter@1.0.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.soter-V1-ndk.so",
             ],
             shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.soter@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.soter@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -27952,7 +27072,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.imsrtpservice@3.0-service-Impl",
+    name: "vendor.qti.latencyaidlservice-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -27960,104 +27080,10 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.imsrtpservice@3.0-service-Impl.so",
+                "proprietary/vendor/lib64/vendor.qti.latencyaidlservice-V1-ndk.so",
             ],
             shared_libs: [
-                "liblog",
-                "libcutils",
-                "libbase",
-                "libutils",
-                "libhardware_legacy",
-                "libhardware",
-                "libhidlbase",
-                "libdiag",
-                "vendor.qti.imsrtpservice@3.0_vendor",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.imsrtpservice@3.0_vendor",
-    stem: "vendor.qti.imsrtpservice@3.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.imsrtpservice@3.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.latency@2.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.latency@2.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.latency@2.1",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.latency@2.1.so",
-            ],
-            shared_libs: [
-                "vendor.qti.latency@2.0",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -28885,6 +27911,8 @@ cc_prebuilt_library_shared {
                 "libhidlmemory",
                 "libc",
                 "libcutils",
+                "libbinder_ndk",
+                "vendor.qti.diaghal-V1-ndk",
                 "libc++",
                 "libm",
                 "libdl",
@@ -29105,6 +28133,32 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "vendor.qti.diaghal-V1-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/vendor.qti.diaghal-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.hardware.common-V2-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "vendor.qti.diaghal@1.0",
     owner: "xiaomi",
     strip: {
@@ -29304,39 +28358,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.iwlan@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/vendor.qti.hardware.data.iwlan@1.0.so",
-            ],
-            shared_libs: [
-                "android.hardware.radio@1.0",
-                "android.hardware.radio@1.1",
-                "android.hardware.radio@1.2",
-                "android.hardware.radio@1.3",
-                "android.hardware.radio@1.4",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.latency@1.0",
     owner: "xiaomi",
     strip: {
@@ -29380,6 +28401,31 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libutils",
                 "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.dpmaidlservice-V1-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/vendor.qti.hardware.dpmaidlservice-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -29600,17 +28646,6 @@ prebuilt_apex {
 }
 
 android_app_import {
-    name: "CACertService",
-    owner: "xiaomi",
-    apk: "proprietary/vendor/app/CACertService/CACertService.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    soc_specific: true,
-}
-
-android_app_import {
     name: "CneApp",
     owner: "xiaomi",
     apk: "proprietary/vendor/app/CneApp/CneApp.apk",
@@ -29643,16 +28678,6 @@ android_app_import {
     soc_specific: true,
 }
 
-android_app_import {
-    name: "DeviceInfo",
-    owner: "xiaomi",
-    apk: "proprietary/system_ext/app/DeviceInfo/DeviceInfo.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    system_ext_specific: true,
-}
 
 android_app_import {
     name: "PowerOffAlarm",
@@ -29673,18 +28698,6 @@ android_app_import {
     dex_preopt: {
         enabled: false,
     },
-    system_ext_specific: true,
-}
-
-android_app_import {
-    name: "dpmserviceapp",
-    owner: "xiaomi",
-    apk: "proprietary/system_ext/priv-app/dpmserviceapp/dpmserviceapp.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    privileged: true,
     system_ext_specific: true,
 }
 
@@ -29910,15 +28923,6 @@ dex_import {
 }
 
 dex_import {
-    name: "vendor.qti.hardware.data.iwlan-V1.0-java",
-    owner: "xiaomi",
-    jars: [
-        "proprietary/system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar",
-    ],
-    system_ext_specific: true,
-}
-
-dex_import {
     name: "vendor.qti.hardware.data.latency-V1.0-java",
     owner: "xiaomi",
     jars: [
@@ -29932,6 +28936,15 @@ dex_import {
     owner: "xiaomi",
     jars: [
         "proprietary/system_ext/framework/vendor.qti.hardware.data.qmi-V1.0-java.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.qti.hardware.dpmaidlservice-V1-java",
+    owner: "xiaomi",
+    jars: [
+        "proprietary/system_ext/framework/vendor.qti.hardware.dpmaidlservice-V1-java.jar",
     ],
     system_ext_specific: true,
 }
@@ -29964,9 +28977,63 @@ dex_import {
 }
 
 prebuilt_etc_xml {
-    name: "vendor.qti.gnss@4.3-service.xml",
+    name: "android.hardware.gnss-aidl-service-qti.xml",
     owner: "xiaomi",
-    src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.gnss@4.3-service.xml",
+    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.gnss-aidl-service-qti.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "datafactoryservice-saidl.xml",
+    owner: "xiaomi",
+    src: "proprietary/vendor/etc/vintf/manifest/datafactoryservice-saidl.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "mwqem-saidl.xml",
+    owner: "xiaomi",
+    src: "proprietary/vendor/etc/vintf/manifest/mwqem-saidl.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "vendor.qti.diag.hal.service.xml",
+    owner: "xiaomi",
+    src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.diag.hal.service.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "vendor.qti.gnss-service.xml",
+    owner: "xiaomi",
+    src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.gnss-service.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "vendor.qti.hardware.alarm.xml",
+    owner: "xiaomi",
+    src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.alarm.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "vendor.qti.hardware.soter-service.xml",
+    owner: "xiaomi",
+    src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.soter-service.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -29987,38 +29054,13 @@ cc_prebuilt_binary {
                 "libdsutils",
                 "librmnetctl",
                 "libqmi_cci",
-                "libqmiservices",
+                "libqmiservices-v37",
                 "libnetutils",
                 "libcutils",
                 "libqmi_client_qmux",
                 "libqmi_encdec",
                 "libqcmaputils",
                 "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "adsprpcd",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/adsprpcd",
-            ],
-            shared_libs: [
-                "liblog",
-                "libc++",
-                "libc",
                 "libm",
                 "libdl",
             ],
@@ -30045,24 +29087,17 @@ cc_prebuilt_binary {
                 "libcutils",
                 "liblog",
                 "libnetutils",
-                "libqti_vndfwk_detect",
+                "libqti_vndfwk_detect_vendor",
                 "libutils",
                 "libcne",
                 "libcneapiclient",
-                "libqmiservices",
+                "libqmiservices-v37",
                 "libhidlbase",
+                "libbinder_ndk",
                 "libandroid_net",
-                "vendor.qti.hardware.data.cne.internal.api@1.0_vendor",
-                "vendor.qti.hardware.data.cne.internal.constants@1.0_vendor",
-                "vendor.qti.hardware.data.cne.internal.server@1.0_vendor",
-                "vendor.qti.hardware.data.latency@1.0_vendor",
-                "vendor.qti.data.factory@2.0",
-                "vendor.qti.data.factory@2.1",
-                "vendor.qti.data.factory@2.2",
-                "vendor.qti.data.factory@2.3",
-                "vendor.qti.latency@2.0",
-                "vendor.qti.latency@2.1",
-                "vendor.qti.hardware.mwqemadapter@1.0_vendor",
+                "vendor.qti.latencyaidlservice-V1-ndk",
+                "vendor.qti.data.factoryservice-V3-ndk",
+                "vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -30112,26 +29147,21 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dpmQmiMgr",
+    name: "diag-router",
     owner: "xiaomi",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/dpmQmiMgr",
+                "proprietary/vendor/bin/diag-router",
             ],
             shared_libs: [
-                "libcutils",
-                "liblog",
-                "libbase",
                 "libutils",
-                "libhardware_legacy",
-                "libhardware",
-                "libhidlbase",
-                "libqmi_cci",
-                "libqmi_client_helper",
-                "libqmiservices",
-                "libdpmqmihal",
-                "com.qualcomm.qti.dpm.api@1.0_vendor",
+                "libqrtr",
+                "liblog",
+                "libcutils",
+                "libavservices_minijail",
+                "libbinder_ndk",
+                "vendor.qti.diaghal-V1-ndk_vendor",
                 "libc++",
                 "libc",
                 "libm",
@@ -30206,26 +29236,19 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.bluetooth@1.0-service-qti",
+    name: "android.hardware.gatekeeper@1.0-service-qti",
     owner: "xiaomi",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti",
+                "proprietary/vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti",
             ],
             shared_libs: [
-                "liblog",
-                "libcutils",
-                "libutils",
+                "android.hardware.gatekeeper@1.0",
+                "libhardware",
                 "libhidlbase",
-                "android.hardware.bluetooth@1.0",
-                "vendor.qti.hardware.fm@1.0",
-                "com.dsi.ant@1.0",
-                "vendor.qti.hardware.bluetooth_sar@1.0",
-                "vendor.qti.hardware.bluetooth_sar@1.1",
-                "vendor.qti.hardware.btconfigstore@1.0",
-                "vendor.qti.hardware.btconfigstore@2.0",
-                "libqti_vndfwk_detect",
+                "libutils",
+                "liblog",
                 "libc++",
                 "libc",
                 "libm",
@@ -30243,19 +29266,23 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.gatekeeper@1.0-service-qti",
+    name: "android.hardware.gnss-aidl-service-qti",
     owner: "xiaomi",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti",
+                "proprietary/vendor/bin/hw/android.hardware.gnss-aidl-service-qti",
             ],
             shared_libs: [
-                "android.hardware.gatekeeper@1.0",
-                "libhardware",
-                "libhidlbase",
-                "libutils",
                 "liblog",
+                "libcutils",
+                "libbase",
+                "libutils",
+                "libgps.utils",
+                "liblocation_api",
+                "libbinder_ndk",
+                "android.hardware.gnss-V7-ndk",
+                "android.hardware.gnss-aidl-impl-qti",
                 "libc++",
                 "libc",
                 "libm",
@@ -30372,21 +29399,25 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.qti.hardware.alarm@1.0-service",
+    name: "vendor.qti.hardware.alarm-service",
     owner: "xiaomi",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/hw/vendor.qti.hardware.alarm@1.0-service",
+                "proprietary/vendor/bin/hw/vendor.qti.hardware.alarm-service",
             ],
             shared_libs: [
                 "liblog",
                 "libcutils",
                 "libbase",
                 "libutils",
+                "libbinder",
                 "libhardware",
                 "libhidlbase",
-                "vendor.qti.hardware.alarm@1.0",
+                "libbinder_ndk",
+                "libavservices_minijail",
+                "vendor.qti.hardware.alarm-impl",
+                "vendor.qti.hardware.alarm-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -30404,18 +29435,20 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.qti.hardware.soter@1.0-service",
+    name: "vendor.qti.hardware.soter-service",
     owner: "xiaomi",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/hw/vendor.qti.hardware.soter@1.0-service",
+                "proprietary/vendor/bin/hw/vendor.qti.hardware.soter-service",
             ],
             shared_libs: [
-                "vendor.qti.hardware.soter@1.0",
-                "libhidlbase",
                 "liblog",
+                "libbase",
                 "libutils",
+                "libbinder_ndk",
+                "vendor.qti.hardware.soter-V1-ndk",
+                "vendor.qti.hardware.soter-impl",
                 "libc++",
                 "libc",
                 "libm",
@@ -30593,45 +29626,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "loc_launcher",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/loc_launcher",
-            ],
-            shared_libs: [
-
-                "liblog",
-
-                "libutils",
-
-                "libcutils",
-
-                "libgps.utils",
-
-                "libqti_vndfwk_detect",
-
-                "libc++",
-
-                "libc",
-
-                "libm",
-
-                "libdl",
-
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "lowi-server",
     owner: "xiaomi",
     target: {
@@ -30640,31 +29634,26 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/lowi-server",
             ],
             shared_libs: [
-
                 "libcutils",
-
                 "libgps.utils",
-
+                "libloc_base_util",
+                "libloc_mq_client",
                 "liblog",
-
                 "libnl",
-
                 "libwpa_client",
-
+                "liblowi_common",
+                "libprotobuf-cpp-lite",
+                "libbinder_ndk",
+                "libz",
+                "libcrypto",
+                "libcld80211",
                 "libqmi_cci",
-
                 "libqmi_common_so",
-
                 "libdiag",
-
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
     },
@@ -30687,7 +29676,9 @@ cc_prebuilt_binary {
             shared_libs: [
                 "libcutils",
                 "liblowi_client",
-                "libminksocket",
+                "libminksocket_vendor",
+                "libloc_base_util",
+                "liblowi_common",
                 "libc++",
                 "libc",
                 "libm",
@@ -30846,6 +29837,8 @@ cc_prebuilt_binary {
     prefer: true,
     soc_specific: true,
 }
+
+
 
 cc_prebuilt_binary {
     name: "pm-proxy",
@@ -31041,41 +30034,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "qti",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/qti",
-            ],
-            shared_libs: [
-                "libc",
-                "liblog",
-                "libdiag",
-                "libdsutils",
-                "librmnetctl",
-                "libqmi_cci",
-                "libqmiservices",
-                "libnetutils",
-                "libcutils",
-                "libqmi_client_qmux",
-                "libqmi_encdec",
-                "libqcmaputils",
-                "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "rmt_storage",
     owner: "xiaomi",
     target: {
@@ -31205,7 +30163,40 @@ cc_prebuilt_binary {
                 "libcutils",
                 "libqmi_cci",
                 "libqmi_common_so",
+                "libqmi_csi",
                 "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "vendor.dpmd",
+    owner: "xiaomi",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/vendor.dpmd",
+            ],
+            shared_libs: [
+                "vendor.libdpmframework",
+                "libdiag",
+                "libcutils",
+                "libutils",
+                "libqmi_cci",
+                "libqmi_client_helper",
+                "libqmiservices-v37",
+                "vendor.qti.hardware.dpmaidlservice-V1-ndk_vendor",
+                "libc++",
+                "libc",
                 "libm",
                 "libdl",
             ],
@@ -31228,43 +30219,27 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/xtra-daemon",
             ],
             shared_libs: [
-
                 "libutils",
-
                 "libcutils",
-
                 "libcrypto",
-
                 "libssl",
-
                 "libsqlite",
-
                 "libgps.utils",
-
+                "libloc_nanopb",
                 "libloc_core",
-
                 "libizat_core",
-
                 "liblbs_core",
-
+                "libloc_base_util",
                 "liblog",
-
                 "libandroid_net",
-
-                "libavservices_minijail",
-
-                "libcdfw_remote_api",
-
-                "libqcc_file_agent",
-
+                "libsys_info_cache",
+                "libpal_net_if",
+                "libbinder",
+                "libbinder_ndk",
                 "libc++",
-
                 "libc",
-
                 "libm",
-
                 "libdl",
-
             ],
         },
     },
@@ -31288,17 +30263,15 @@ cc_prebuilt_binary {
                 "libcutils",
                 "liblog",
                 "libcrypto",
-                "libz",
                 "libsqlite",
-                "libqmi_cci",
-                "libqmi_common_so",
                 "libgps.utils",
-                "libloc_core",
-                "libizat_core",
-                "liblbs_core",
-                "libavservices_minijail",
-                "libgdtap",
+                "libloc_nanopb",
+                "libloc_base_util",
+                "libloc_mq_client",
+                "liblowi_common",
                 "liblowi_client",
+                "libizat_core",
+                "libavservices_minijail",
                 "libc++",
                 "libc",
                 "libm",
@@ -31401,3 +30374,450 @@ install_symlink {
     symlink_target: "/vendor/lib64/egl/libq3dtools_adreno.so",
 }
 
+cc_prebuilt_library_shared {
+    name: "android.hardware.bluetooth@1.0-impl-qti",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "libcutils",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libdiag",
+                "libqmiservices",
+                "libqmi_cci",
+                "libbtnv",
+                "android.hardware.bluetooth@1.0",
+                "libsoc_helper",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "android.hardware.bluetooth@1.0-service-qti",
+    owner: "xiaomi",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libutils",
+                "libhidlbase",
+                "android.hardware.bluetooth@1.0",
+                "vendor.qti.hardware.fm@1.0",
+                "com.dsi.ant@1.0",
+                "vendor.qti.hardware.bluetooth_sar@1.0",
+                "vendor.qti.hardware.bluetooth_sar@1.1",
+                "vendor.qti.hardware.btconfigstore@1.0",
+                "vendor.qti.hardware.btconfigstore@2.0",
+                "libqti_vndfwk_detect",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libbt-hidlclient",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libbt-hidlclient.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libhidlbase",
+                "android.hardware.bluetooth@1.0",
+                "com.dsi.ant@1.0",
+                "vendor.qti.hardware.fm@1.0",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.bluetooth_sar@1.0",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.bluetooth_sar@1.1",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.1.so",
+            ],
+            shared_libs: [
+                "vendor.qti.hardware.bluetooth_sar@1.0",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.bluetooth_sar@1.1-impl",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@1.1-impl.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libutils",
+                "liblog",
+                "libbase",
+                "libcutils",
+                "vendor.qti.hardware.bluetooth_sar@1.0",
+                "vendor.qti.hardware.bluetooth_sar@1.1",
+                "android.hardware.bluetooth@1.0-impl-qti",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.btconfigstore@2.0-impl",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/vendor.qti.hardware.btconfigstore@2.0-impl.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "libcutils",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "vendor.qti.hardware.btconfigstore@2.0",
+                "android.hardware.bluetooth@1.0-impl-qti",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "fingerprint.sdm660",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/fingerprint.sdm660.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "sensors.ssc",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/sensors.ssc.so",
+            ],
+            shared_libs: [
+                "libqmi",
+                "libutils",
+                "libcutils",
+                "liblog",
+                "libhardware",
+                "libsensor1",
+                "libsensor_reg",
+                "libdiag",
+                "libpower",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/sensors.ssc.so",
+            ],
+            shared_libs: [
+                "libqmi",
+                "libutils",
+                "libcutils",
+                "liblog",
+                "libhardware",
+                "libsensor1",
+                "libsensor_reg",
+                "libdiag",
+                "libpower",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "adsprpcd",
+    owner: "xiaomi",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/adsprpcd",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libadsp_default_listener",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libadsp_default_listener.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libadsprpc",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libadsp_default_listener.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libadsprpc",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libadsprpc",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libadsprpc.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libhardware",
+                "libutils",
+                "vendor.qti.hardware.dsp@1.0",
+                "liblog",
+                "libc",
+                "libcutils",
+                "libion",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libadsprpc.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libhardware",
+                "libutils",
+                "vendor.qti.hardware.dsp@1.0",
+                "liblog",
+                "libc",
+                "libcutils",
+                "libion",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libcdsprpc",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libcdsprpc.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libhardware",
+                "libutils",
+                "vendor.qti.hardware.dsp@1.0",
+                "liblog",
+                "libc",
+                "libcutils",
+                "libion",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
